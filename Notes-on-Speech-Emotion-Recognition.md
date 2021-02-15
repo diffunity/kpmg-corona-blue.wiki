@@ -1,7 +1,7 @@
 ## Speech Emotion Recognition
 ### Datasets
 - DAIC-WOZ Database [Link](https://dcapswoz.ict.usc.edu/) | [Detail](https://dcapswoz.ict.usc.edu/wwwutil_files/DAICWOZDepression_Documentation.pdf)
-  - Each participant's speech depression is scored by PHQ-8
+  - Each participant's depression is scored by PHQ-8
   - If the PHQ score is more than 10 points, the subject is diagnosed with depression.
 
 ### Related Papers
