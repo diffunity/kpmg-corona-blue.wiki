@@ -13,7 +13,8 @@
 
 ### Implementation
 - Pytorch Implementation of GoEmotions with Huggingface Transformers [Link](https://github.com/monologg/GoEmotions-pytorch)
-  - Provides pipelines of pre-trained models.
+  - Pipelines of pre-trained models and three kinds of taxonomies are provided.
 
 ### Other github pages on emotion recognition to look into
 - https://github.com/NVIDIA/sentiment-discovery
+- https://github.com/abdulfatir/twitter-sentiment-analysis
