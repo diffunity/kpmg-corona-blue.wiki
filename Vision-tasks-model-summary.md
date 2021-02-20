@@ -50,8 +50,8 @@ FER model is used for emotion classification of faces from both images and video
 
 * Image analysis structure
 
-![](https://github.com/diffunity/kpmg-corona-blue/blob/vision/images/image_UML.jpg)
+![](https://github.com/diffunity/kpmg-corona-blue/blob/vision/vision_model/images/image_UML.jpg)
 
 * Video analysis structure
 
-![](https://github.com/diffunity/kpmg-corona-blue/blob/video/images/video_UML.jpg)
+![](https://github.com/diffunity/kpmg-corona-blue/blob/video/video_model/images/video_UML.jpg)
