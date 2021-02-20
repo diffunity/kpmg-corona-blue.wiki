@@ -6,7 +6,7 @@
 
 * [Vision task model summary](https://github.com/diffunity/kpmg-corona-blue/wiki/Vision-tasks-model-summary)
 
-* [NLP task model summary]()
+* [NLP task model summary](https://github.com/diffunity/kpmg-corona-blue/wiki/NLP-task-model-summary)
 
 ### Brief notes on research findings
 
