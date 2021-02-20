@@ -1,4 +1,4 @@
-## Navigate
+## Navigating side-bar
 
 ### Summary by tasks
 
