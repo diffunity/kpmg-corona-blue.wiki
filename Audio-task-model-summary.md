@@ -17,7 +17,7 @@ For Text Sentiment Analysis
 - Recognize the voice of raw format through [ETRI API](https://aiopen.etri.re.kr/guide_recognition.php)
  
 ### Demo
-You can run voice_demo.ipynb directly by linking it to Google Colaboratory. [Link](https://github.com/diffunity/kpmg-corona-blue/blob/audio/audio_model/voice_demo.ipynb) 
+You can run voice_demo.ipynb directly by linking it to Google Colaboratory. [Link](https://colab.research.google.com/drive/1qsgt-7xvCmvtI6asVlJy4iW1jMS1xXQG?usp=sharing) 
 
 ### Related Papers
 - The Distress Analysis Interview Corpus of human and computer interviews [Link](http://www.lrec-conf.org/proceedings/lrec2014/pdf/508_Paper.pdf)
